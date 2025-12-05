@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>5 Ways to Project Real Confidence She Can't Ignore</title>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Source+Sans+Pro:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --red: #E31C25;
+            --red-dark: #B8151C;
+            --black: #0A0A0A;
+            --off-black: #1A1A1A;
+            --white: #FFFFFF;
+            --off-white: #F5F5F5;
+            --gray: #888888;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Source Sans Pro', sans-serif;
+            background: var(--black);
+            color: var(--white);
+            line-height: 1.7;
+            overflow-x: hidden;
+        }
+
+        /* Hero Section */
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 60px 24px;
+            position: relative;
+            background: 
+                radial-gradient(ellipse at 50% 0%, rgba(227, 28, 37, 0.15) 0%, transparent 50%),
+                var(--black);
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url("data:image/svg+xml,%3Csvg viewBox='0 0 400 400' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+            opacity: 0.03;
+            pointer-events: none;
+        }
+
+        .badge {
+            display: inline-block;
+            background: var(--red);
+            color: var(--white);
+            font-family: 'Bebas Neue', sans-serif;
+            font-size: 14px;
+            letter-spacing: 3px;
+            padding: 8px 20px;
+            margin-bottom: 30px;
+            animation: slideDown 0.8s ease-out;
+        }
+
+        .hero h1 {
+            font-family: 'Bebas Neue', sans-serif;
+            font-size: clamp(48px, 10vw, 100px);
+            line-height: 0.95;
+            letter-spacing: 2px;
+            margin-bottom: 24px;
+            animation: slideUp 0.8s ease-out 0.2s backwards;
+        }
+
+        .hero h1 span {
+            color: var(--red);
+        }
+
+        .hero-subtitle {
+            font-size: 20px;
+            color: var(--gray);
+            max-width: 600px;
+            margin-bottom: 40px;
+            animation: fadeIn 1s ease-out 0.4s backwards;
+        }
+
+        .scroll-indicator {
+            position: absolute;
+            bottom: 40px;
+            left: 50%;
+            transform: translateX(-50%);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 8px;
+            color: var(--gray);
+            font-size: 12px;
+            letter-spacing: 2px;
+            animation: bounce 2s infinite;
+        }
+
+        .scroll-indicator .arrow {
+            width: 24px;
+            height: 24px;
+            border-right: 2px solid var(--red);
+            border-bottom: 2px solid var(--red);
+            transform: rotate(45deg);
+        }
+
+        /* Content Sections */
+        .content {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        .intro {
+            padding: 80px 0;
+            border-bottom: 1px solid rgba(255,255,255,0.1);
+        }
+
+        .intro p {
+            font-size: 20px;
+            color: var(--off-white);
+            margin-bottom: 20px;
+        }
+
+        .intro p:first-child::first-letter {
+            font-family: 'Bebas Neue', sans-serif;
+            font-size: 72px;
+            float: left;
+            line-height: 0.8;
+            margin-right: 12px;
+            margin-top: 8px;
+            color: var(--red);
+        }
+
+        /* Tip Cards */
+        .tip {
+            padding: 80px 0;
+            border-bottom: 1px solid rgba(255,255,255,0.1);
+            position: relative;
+        }
+
+        .tip-number {
+            font-family: 'Bebas Neue', sans-serif;
+            font-size: 180px;
+            color: var(--off-black);
+            position: absolute;
+            top: 40px;
+            left: -20px;
+            line-height: 1;
+            z-index: 0;
+            user-select: none;
+        }
+
+        .tip-content {
+            position: relative;
+            z-index: 1;
+        }
+
+        .tip h2 {
+            font-family: 'Bebas Neue', sans-serif;
+            font-size: 36px;
+            letter-spacing: 1px;
+            margin-bottom: 24px;
+            display: flex;
+            align-items: center;
+            gap: 16px;
+        }
+
+        .tip h2::before {
+            content: '';
+            width: 40px;
+            height: 4px;
+            background: var(--red);
+            flex-shrink: 0;
+        }
+
+        .tip p {
+            font-size: 18px;
+            color: var(--off-white);
+            margin-bottom: 20px;
+        }
+
+        .tip strong {
+            color: var(--red);
+            font-weight: 700;
+        }
+
+        .action-box {
+            background: linear-gradient(135deg, var(--off-black) 0%, var(--black) 100%);
+            border-left: 4px solid var(--red);
+            padding: 24px 28px;
+            margin-top: 28px;
+        }
+
+        .action-box h3 {
+            font-family: 'Bebas Neue', sans-serif;
+            font-size: 18px;
+            letter-spacing: 2px;
+            color: var(--red);
+            margin-bottom: 12px;
+        }
+
+        .action-box p {
+            margin: 0;
+            font-size: 16px;
+            color: var(--off-white);
+        }
+
+        /* Quote Block */
+        .quote-block {
+            background: var(--red);
+            padding: 60px 40px;
+            margin: 80px 0;
+            text-align: center;
+            position: relative;
+        }
+
+        .quote-block::before {
+            content: '"';
+            font-family: 'Bebas Neue', sans-serif;
+            font-size: 200px;
+            position: absolute;
+            top: -40px;
+            left: 20px;
+            color: rgba(0,0,0,0.2);
+            line-height: 1;
+        }
+
+        .quote-block p {
+            font-size: 24px;
+            font-weight: 600;
+            color: var(--white);
+            position: relative;
+            z-index: 1;
+        }
+
+        /* CTA Section */
+        .cta-section {
+            padding: 100px 0;
+            text-align: center;
+            background: 
+                radial-gradient(ellipse at 50% 100%, rgba(227, 28, 37, 0.1) 0%, transparent 50%),
+                var(--black);
+        }
+
+        .cta-section h2 {
+            font-family: 'Bebas Neue', sans-serif;
+            font-size: 48px;
+            letter-spacing: 2px;
+            margin-bottom: 20px;
+        }
+
+        .cta-section p {
+            font-size: 18px;
+            color: var(--gray);
+            margin-bottom: 40px;
+            max-width: 500px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .cta-button {
+            display: inline-block;
+            background: var(--red);
+            color: var(--white);
+            font-family: 'Bebas Neue', sans-serif;
+            font-size: 20px;
+            letter-spacing: 3px;
+            padding: 18px 50px;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .cta-button::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255,255,255,0.2), transparent);
+            transition: left 0.5s ease;
+        }
+
+        .cta-button:hover {
+            background: var(--red-dark);
+            transform: translateY(-2px);
+            box-shadow: 0 10px 30px rgba(227, 28, 37, 0.3);
+        }
+
+        .cta-button:hover::before {
+            left: 100%;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 40px 24px;
+            border-top: 1px solid rgba(255,255,255,0.1);
+            color: var(--gray);
+            font-size: 14px;
+        }
+
+        /* Animations */
+        @keyframes slideUp {
+            from {
+                opacity: 0;
+                transform: translateY(40px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes slideDown {
+            from {
+                opacity: 0;
+                transform: translateY(-20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        @keyframes bounce {
+            0%, 100% { transform: translateX(-50%) translateY(0); }
+            50% { transform: translateX(-50%) translateY(10px); }
+        }
+
+        /* Responsive */
+        @media (max-width: 600px) {
+            .tip-number {
+                font-size: 120px;
+                top: 50px;
+            }
+            
+            .quote-block {
+                padding: 40px 24px;
+            }
+            
+            .quote-block p {
+                font-size: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <section class="hero">
+        <div class="badge">DATING MASTERY</div>
+        <h1>5 WAYS TO PROJECT<br><span>REAL CONFIDENCE</span><br>SHE CAN'T IGNORE</h1>
+        <p class="hero-subtitle">Forget fake-it-til-you-make-it. These are the signals of genuine masculine presence that women instinctively recognize.</p>
+        <div class="scroll-indicator">
+            <span>SCROLL</span>
+            <div class="arrow"></div>
+        </div>
+    </section>
+
+    <div class="content">
+
+        <section class="intro">
+            <p>Women have an almost supernatural ability to detect fake confidence. They've been approached by hundreds of guys running routines, puffing up their chests, and pretending to be something they're not. It doesn't work.</p>
+            <p>Real confidence isn't loud. It isn't aggressive. It's a quiet certainty that you belong wherever you are—and that you don't need anyone's approval to prove it.</p>
+            <p>Here are five ways to project that unshakeable presence.</p>
+        </section>
+
+        <section class="tip">
+            <div class="tip-number">01</div>
+            <div class="tip-content">
+                <h2>HOLD EYE CONTACT ONE BEAT LONGER</h2>
+                <p>Most men break eye contact first. It's subtle, but she notices. That split-second where you look away before she does? It signals submission. Uncertainty. That you're not quite sure you deserve her attention.</p>
+                <p><strong>Confident men hold.</strong> Not in a creepy, unblinking stare—but in a relaxed, unhurried way that says "I'm completely comfortable looking at you." When you feel the urge to look away, count one more second. Then let your gaze drift slowly, deliberately.</p>
+                <p>This tiny shift changes everything. It communicates that you're comfortable with tension, with intimacy, with desire. That you don't need to escape discomfort.</p>
+                <div class="action-box">
+                    <h3>TRY THIS TODAY</h3>
+                    <p>In every conversation—with the barista, your coworker, anyone—practice holding eye contact until they look away first. Notice how it changes the dynamic.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="tip">
+            <div class="tip-number">02</div>
+            <div class="tip-content">
+                <h2>SPEAK SLOWER THAN FEELS NATURAL</h2>
+                <p>Nervous energy makes us speed up. We rush to fill silences, to finish our thoughts before someone interrupts, to prove we have something valuable to say. Women read this instantly.</p>
+                <p><strong>Slow speech signals power.</strong> When you speak at 70% of your natural pace, you're communicating that your words matter. That you expect people to wait. That you're not afraid of silence.</p>
+                <p>Pause before you answer questions. Let your sentences breathe. End statements without immediately filling the air with more words. The space you create draws people in—it makes them lean forward, waiting for what comes next.</p>
+                <div class="action-box">
+                    <h3>TRY THIS TODAY</h3>
+                    <p>Record yourself speaking for 60 seconds, then play it back. You'll be shocked how fast you sound. Practice the same message at half speed until it feels almost uncomfortably slow. That's your new baseline.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="tip">
+            <div class="tip-number">03</div>
+            <div class="tip-content">
+                <h2>TAKE UP PHYSICAL SPACE</h2>
+                <p>Anxious men make themselves small. They cross their arms, hunch their shoulders, keep their elbows tucked in. They're trying not to be noticed—not to impose on anyone's space.</p>
+                <p><strong>Confident men expand.</strong> Not in an aggressive, legs-spread-wide way, but in a relaxed openness. Arms uncrossed. Shoulders back and down. Hands visible and still. Feet planted wider than feels normal.</p>
+                <p>This isn't about dominance. It's about comfort. You're communicating that you're not a threat, but you're also not afraid. You belong here. You're not apologizing for existing.</p>
+                <div class="action-box">
+                    <h3>TRY THIS TODAY</h3>
+                    <p>Set a recurring phone alarm. Every time it goes off, check your posture: Are you making yourself smaller? Expand. Open your chest. Plant your feet. Own your space.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="tip">
+            <div class="tip-number">04</div>
+            <div class="tip-content">
+                <h2>RESPOND RATHER THAN REACT</h2>
+                <p>When someone tests you—and attractive women will—the instinct is to react immediately. To defend, explain, or prove yourself. This is the opposite of confidence.</p>
+                <p><strong>Confident men pause.</strong> They let the words land. They consider. And then they respond from a place of calm rather than reacting from a place of emotion. The gap between stimulus and response is where your power lives.</p>
+                <p>When she says something provocative, when she challenges you, when she throws out a test—breathe. Smile slightly. Let the tension exist. Then respond with calm, centered energy. No defensiveness. No trying to win. Just unshakeable groundedness.</p>
+                <div class="action-box">
+                    <h3>TRY THIS TODAY</h3>
+                    <p>The next time anyone says something that triggers a reaction—criticism, a question, a challenge—count to three before responding. Notice how the pause changes both your answer and their perception of you.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="tip">
+            <div class="tip-number">05</div>
+            <div class="tip-content">
+                <h2>BE WILLING TO WALK AWAY</h2>
+                <p>Nothing communicates confidence like the genuine willingness to lose the interaction. Most men are clinging—to her approval, to the possibility of success, to the validation of being chosen.</p>
+                <p><strong>Confident men have options.</strong> Not because they're juggling ten women, but because they value themselves enough to know that any single interaction isn't life or death. They can enjoy the moment without needing a specific outcome.</p>
+                <p>This isn't about playing games or pretending not to care. It's about genuinely understanding your own worth. You're a complete person whether she's interested or not. The interaction is an opportunity, not a necessity.</p>
+                <div class="action-box">
+                    <h3>TRY THIS TODAY</h3>
+                    <p>Before any interaction that matters to you, say this internally: "This would be nice, but I don't need it." Feel the difference in how you show up when the outcome doesn't control you.</p>
+                </div>
+            </div>
+        </section>
+
+        <div class="quote-block">
+            <p>Confidence isn't the absence of fear. It's the presence of self-trust. She can feel the difference.</p>
+        </div>
+
+    </div>
+
+    <section class="cta-section">
+        <div class="content">
+            <h2>READY TO BUILD UNSHAKEABLE CONFIDENCE?</h2>
+            <p>These five shifts are just the beginning. Book a free strategy call to discover what's really holding you back—and how to break through it.</p>
+            <a href="#" class="cta-button">BOOK YOUR FREE CALL</a>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2025 All Rights Reserved</p>
+    </footer>
+
+</body>
+</html>
